@@ -1,0 +1,34 @@
+model,exercise,n_pairs,term,coef,lo,hi
+with_visibility,squat knee flexion,1662,Intercept,-35.19750456071716,-52.44427071376201,-17.9507384076723
+with_visibility,squat knee flexion,1662,max_view10,2.1185718170750287,1.6875730234269382,2.5495706107231193
+with_visibility,squat knee flexion,1662,sep90,-1.3549408083107006,-2.302151501890104,-0.4077301147312974
+with_visibility,squat knee flexion,1662,min_vis01,3.7367359625145338,2.1619943639729837,5.311477561056083
+with_visibility,squat knee flexion,1662,participant SD,2.9508142980877397,,
+geometry_only,squat knee flexion,1662,Intercept,5.15611677685133,2.5532935835186614,7.758939970183999
+geometry_only,squat knee flexion,1662,max_view10,1.240278891499878,1.018018056911963,1.4625397260877928
+geometry_only,squat knee flexion,1662,sep90,-1.009691711281153,-1.9517565201203635,-0.06762690244194247
+geometry_only,squat knee flexion,1662,participant SD,2.5999231843029946,,
+with_visibility,arm-abduction shoulder abduction,1668,Intercept,188.34920027770283,158.33116425659563,218.36723629881004
+with_visibility,arm-abduction shoulder abduction,1668,max_view10,4.196219354202337,3.5780675052636446,4.81437120314103
+with_visibility,arm-abduction shoulder abduction,1668,sep90,-6.422253990755379,-8.842620778608165,-4.0018872029025925
+with_visibility,arm-abduction shoulder abduction,1668,min_vis01,-21.26168505189106,-22.66758678916214,-19.85578331461998
+with_visibility,arm-abduction shoulder abduction,1668,occluded,-23.728566786295758,-28.34182773640663,-19.115305836184888
+with_visibility,arm-abduction shoulder abduction,1668,participant SD,30.171438248927803,,
+geometry_only,arm-abduction shoulder abduction,1668,Intercept,-20.664450428362755,-27.09055430386655,-14.23834655285896
+geometry_only,arm-abduction shoulder abduction,1668,max_view10,5.64312475107733,4.887462155675884,6.398787346478777
+geometry_only,arm-abduction shoulder abduction,1668,sep90,-5.188431208969967,-8.181511117496434,-2.1953513004435004
+geometry_only,arm-abduction shoulder abduction,1668,occluded,34.54869060403669,31.410898063239863,37.686483144833524
+geometry_only,arm-abduction shoulder abduction,1668,participant SD,5.69625828675044,,
+corr,arm-abduction shoulder abduction,1668,"corr(occluded, min_vis)",-0.8613259449927058,,
+with_visibility,shoulder extension,1665,Intercept,19.457866471549824,13.931230882037879,24.984502061061768
+with_visibility,shoulder extension,1665,max_view10,3.0619810210181533,2.6130522513181385,3.510909790718168
+with_visibility,shoulder extension,1665,sep90,0.7676275680759448,-0.8102077975356696,2.345462933687559
+with_visibility,shoulder extension,1665,min_vis01,-1.7228527625779235,-2.3201157977300406,-1.1255897274258064
+with_visibility,shoulder extension,1665,occluded,-4.517241393657781,-6.660505273944118,-2.373977513371445
+with_visibility,shoulder extension,1665,participant SD,4.246838829264931,,
+geometry_only,shoulder extension,1665,Intercept,9.188926352703744,4.648234991372995,13.729617714034493
+geometry_only,shoulder extension,1665,max_view10,2.348764998548632,1.970654821237054,2.7268751758602097
+geometry_only,shoulder extension,1665,sep90,2.3438359958393824,0.8501781290304069,3.837493862648358
+geometry_only,shoulder extension,1665,occluded,-0.2569988246786026,-1.8242813652185796,1.3102837158613745
+geometry_only,shoulder extension,1665,participant SD,4.63853214814351,,
+corr,shoulder extension,1665,"corr(occluded, min_vis)",-0.5569094364279209,,

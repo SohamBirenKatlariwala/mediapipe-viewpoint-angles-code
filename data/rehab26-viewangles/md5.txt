@@ -1,0 +1,5 @@
+2f89da48c2c26b4868a59deaa4fb3ed9  Error_types.csv
+502475f709390d96b599da65fa45ffd3  Segmentation.txt
+2d6999cedf3775d3e9dded2e87b8d035  joint_names.txt
+3d1cf6b552f60ef03eb8f5db977c139f  Segmentation.csv
+303ba8e1c236ee52dac7c0b8ac23789f  jointSequences-mediapipe.zip
